@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Trust-First Retention product case study</title>
+  <desc id="desc">A cream and green product case study preview with a cancellation decision and four launch metrics.</desc>
+  <rect width="1200" height="630" fill="#f5f1e8"/>
+  <circle cx="1030" cy="90" r="260" fill="#dce98f" opacity=".62"/>
+  <rect x="64" y="58" width="48" height="48" rx="24" fill="#174f3b"/>
+  <text x="88" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="white">TF</text>
+  <text x="126" y="88" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#17211b">TRUST-FIRST RETENTION</text>
+  <text x="64" y="202" font-family="Georgia, serif" font-size="74" fill="#17211b">Make leaving easy.</text>
+  <text x="64" y="278" font-family="Georgia, serif" font-size="74" font-style="italic" fill="#174f3b">Make returning believable.</text>
+  <text x="68" y="335" font-family="Arial, sans-serif" font-size="21" fill="#647168">A PRD, friction map, experiment plan, and working decision lab.</text>
+  <rect x="64" y="390" width="1072" height="168" rx="24" fill="#fffdfa" stroke="#d8d4c9"/>
+  <rect x="64" y="390" width="262" height="168" rx="24" fill="#bfe5d1"/>
+  <text x="92" y="428" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#174f3b">RECOMMENDATION</text>
+  <text x="92" y="481" font-family="Georgia, serif" font-size="38" fill="#0e3528">Ship to 25%</text>
+  <text x="92" y="521" font-family="Arial, sans-serif" font-size="15" fill="#174f3b">All trust gates pass</text>
+  <g font-family="Arial, sans-serif" fill="#647168" font-size="13">
+    <text x="366" y="430">30-day retained value</text><text x="566" y="430">Cancellation completion</text><text x="796" y="430">Support contacts</text><text x="978" y="430">Trust score</text>
+  </g>
+  <g font-family="Georgia, serif" fill="#17211b" font-size="34">
+    <text x="366" y="481">+5.8 pp</text><text x="566" y="481">92.6%</text><text x="796" y="481">−22%</text><text x="978" y="481">+0.1</text>
+  </g>
+  <g fill="#174f3b"><rect x="366" y="510" width="150" height="6" rx="3"/><rect x="566" y="510" width="170" height="6" rx="3"/><rect x="796" y="510" width="130" height="6" rx="3"/><rect x="978" y="510" width="102" height="6" rx="3"/></g>
+  <text x="1136" y="600" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#647168">POOJA HEGDE · PRODUCT MANAGER + BUILDER</text>
+</svg>
+
+
