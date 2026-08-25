@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trust-First Retention: an interactive cancellation experience and PM decision lab by Pooja Hegde.">
+  <title>Trust-First Retention · Pooja Hegde</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#overview" aria-label="Trust-First Retention home">
+      <span class="brand-mark">TF</span>
+      <span>Trust-First Retention</span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="#experience">Experience</a>
+      <a href="#friction">Friction</a>
+      <a href="#decision">Decision lab</a>
+      <a href="docs/PRD_REDACTED.md">PRD ↗</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="overview">
+      <div>
+        <p class="eyebrow">Consumer growth · Trust · Retention</p>
+        <h1>Make leaving easy.<br><span>Make returning believable.</span></h1>
+        <p class="hero-copy">A product case study for the moment most retention teams optimize backwards: cancellation. Explore the experience, inspect the friction, and test the launch decision.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#experience">Try the flow</a>
+          <a class="button button-secondary" href="docs/PRD_REDACTED.md">Read the PRD</a>
+        </div>
+      </div>
+      <aside class="decision-card" aria-label="Core product decision">
+        <p class="card-label">Core decision</p>
+        <p class="decision-question">Can we retain more value <em>without</em> making cancellation harder?</p>
+        <dl class="metric-pair">
+          <div><dt>Primary</dt><dd>30-day retained value</dd></div>
+          <div><dt>Non-negotiable</dt><dd>≥ 90% cancel completion</dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 · Product experience</p><h2>One relevant alternative. Zero obstruction.</h2></div>
+        <p>The response changes with the customer's reason; the route back to cancellation never does.</p>
+      </div>
+
+      <div class="experience-grid">
+        <form class="prototype" id="cancel-form">
+          <div class="window-bar"><span></span><span></span><span></span><p>Account · Membership</p></div>
+          <div class="prototype-body">
+            <p class="step-label">Step 1 of 2</p>
+            <h3>What changed?</h3>
+            <p class="supporting">Choose the closest reason. This helps us show one relevant option—and improves the product whether you stay or go.</p>
+            <fieldset>
+              <legend class="sr-only">Cancellation reason</legend>
+              <label class="reason-option"><input type="radio" name="reason" value="cost" checked><span><strong>It costs too much right now</strong><small>Budget or temporary cash-flow pressure</small></span></label>
+              <label class="reason-option"><input type="radio" name="reason" value="unused"><span><strong>I am not using it enough</strong><small>The value is unclear or the habit did not stick</small></span></label>
+              <label class="reason-option"><input type="radio" name="reason" value="missing"><span><strong>It is missing something I need</strong><small>A workflow or capability is blocking value</small></span></label>
+              <label class="reason-option"><input type="radio" name="reason" value="trust"><span><strong>I have a privacy or trust concern</strong><small>I need answers, control, or a clean exit</small></span></label>
+            </fieldset>
+            <button type="button" class="button button-primary full" id="continue-button">Continue</button>
+            <button type="button" class="text-button" id="skip-button">Skip and continue to cancellation</button>
+          </div>
+        </form>
+
+        <aside class="response-panel" aria-live="polite">
+          <p class="card-label">Design response</p>
+          <h3 id="response-title">Offer a 30-day pause</h3>
+          <p id="response-copy">Billing stops today. Preferences and saved work stay intact. The membership restarts only after a reminder three days before renewal.</p>
+          <div class="response-example">
+            <p id="response-kicker">Relevant alternative</p>
+            <strong id="response-offer">Pause for 30 days · $0</strong>
+            <small id="response-detail">No charge today. Reminder before restart.</small>
+          </div>
+          <div class="principle"><span>Rule</span><p id="response-rule">Never preselect the pause. Cancellation remains equally prominent.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="friction">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 · Friction map</p><h2>Diagnose the decision, not the click path.</h2></div>
+        <a href="docs/FRICTION_MAP.md">Open the full evidence map ↗</a>
+      </div>
+      <div class="journey" aria-label="Cancellation friction journey">
+        <article><span>01</span><h3>Find</h3><p>“Where is cancellation?”</p><strong>Navigation debt</strong></article>
+        <article><span>02</span><h3>Understand</h3><p>“What happens to my data?”</p><strong>Consequence ambiguity</strong></article>
+        <article class="journey-focus"><span>03</span><h3>Decide</h3><p>“Is there a better-fit option?”</p><strong>Choice overload</strong></article>
+        <article><span>04</span><h3>Confirm</h3><p>“Did it actually cancel?”</p><strong>Status uncertainty</strong></article>
+        <article><span>05</span><h3>Recover</h3><p>“Can I come back later?”</p><strong>Re-entry anxiety</strong></article>
+      </div>
+      <p class="evidence-note"><strong>Evidence discipline:</strong> the full map labels each friction as observed, inferred, or unknown. Unknowns become research questions—not facts.</p>
+    </section>
+
+    <section class="section" id="decision">
+      <div class="section-heading">
+        <div><p class="eyebrow">03 · Decision lab</p><h2>Would you ship this outcome?</h2></div>
+        <p>Choose a synthetic scenario. The recommendation follows pre-registered thresholds, not the prettiest lift.</p>
+      </div>
+
+      <div class="scenario-controls" role="group" aria-label="Scenario selection">
+        <button type="button" data-scenario="conservative">Conservative</button>
+        <button type="button" data-scenario="base" class="active" aria-pressed="true">Base case</button>
+        <button type="button" data-scenario="upside">Upside</button>
+        <button type="button" data-scenario="trust-fail">Retention up, trust down</button>
+      </div>
+
+      <div class="dashboard">
+        <div class="recommendation" id="recommendation">
+          <div><p class="card-label">Recommendation</p><h3 id="recommendation-title">Ship to 25%</h3></div>
+          <span id="recommendation-badge">All gates pass</span>
+          <p id="recommendation-copy">The base case clears the value threshold and every trust guardrail. Ramp gradually and review reason-level heterogeneity before 100%.</p>
+        </div>
+        <div class="metric-grid" id="metric-grid">
+          <article class="metric-card" data-metric="retained"><p>30-day retained value</p><strong id="metric-retained">+5.8 pp</strong><small>Ship: ≥ +3.0 pp</small><div class="meter"><span id="bar-retained"></span></div></article>
+          <article class="metric-card" data-metric="completion"><p>Cancellation completion</p><strong id="metric-completion">92.6%</strong><small>Guardrail: ≥ 90.0%</small><div class="meter"><span id="bar-completion"></span></div></article>
+          <article class="metric-card" data-metric="contacts"><p>Support contacts</p><strong id="metric-contacts">−22%</strong><small>Guardrail: ≤ 0% change</small><div class="meter"><span id="bar-contacts"></span></div></article>
+          <article class="metric-card" data-metric="trust"><p>Post-flow trust</p><strong id="metric-trust">+0.1</strong><small>Guardrail: ≥ −0.1 / 5</small><div class="meter"><span id="bar-trust"></span></div></article>
+        </div>
+        <div class="decision-rule">
+          <p><strong>Decision rule</strong> Ship only if retained value clears the threshold and every guardrail passes. A dark-pattern win is counted as a product loss.</p>
+          <a href="docs/METRICS_CONTRACT.md">Audit metric definitions ↗</a>
+        </div>
+      </div>
+      <p class="synthetic-note">All values in this lab are synthetic scenario data for portfolio demonstration.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by <a href="https://github.com/Poojaahegde">Pooja Hegde</a> · Product manager + builder</p>
+    <p><a href="docs/PRD_REDACTED.md">PRD</a> · <a href="docs/EXPERIMENT_PLAN.md">Experiment</a> · <a href="https://github.com/Poojaahegde/trust-first-retention">Source</a></p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
+
