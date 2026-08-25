@@ -1,0 +1,7 @@
+scenario,eligible_starts,retained_value_lift_pp,cancel_completion_pct,support_contact_change_pct,trust_delta,decision
+conservative,10000,2.4,91.1,-8,0.0,iterate
+base,10000,5.8,92.6,-22,0.1,ship_to_25_pct
+upside,10000,8.7,94.2,-29,0.2,ramp_to_50_pct
+trust_fail,10000,9.1,84.7,18,-0.4,stop
+
+
