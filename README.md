@@ -6,7 +6,22 @@
 
 [Open the decision lab](https://poojaahegde.github.io/trust-first-retention/) · [Read the redacted PRD](docs/PRD_REDACTED.md) · [Inspect the friction map](docs/FRICTION_MAP.md)
 
+> **Portfolio simulation:** Fictionalized company context and synthetic scenario data. The PRD, decision logic, acceptance criteria, instrumentation plan, and working prototype are my original work.
+
 ![Trust-First Retention preview](assets/preview.svg)
+
+## What's implemented vs. simulated
+
+**Implemented**
+
+- Responsive HTML/CSS/JavaScript cancellation prototype
+- Client-side reason matching, scenario selection, threshold checks, and ship/hold recommendation
+- Redacted PRD, friction map, experiment plan, metric contract, and decision log
+
+**Simulated**
+
+- Company and customer context, funnel inputs, commercial thresholds, and displayed outcomes
+- No production backend, live customer traffic, or completed company experiment
 
 ## The product decision
 
@@ -60,26 +75,16 @@ If retention rises while any trust guardrail fails, the test is a loss.
 
 ## Repository map
 
-```text
-.
-├── index.html                 Interactive product + decision lab
-├── app.js                     Local interactions and scenario model
-├── styles.css                 Responsive, accessible presentation
-├── docs/
-│   ├── PRD_REDACTED.md        Full product requirements document
-│   ├── FRICTION_MAP.md        Journey-level friction diagnosis
-│   ├── EXPERIMENT_PLAN.md     Pre-launch experiment design
-│   ├── METRICS_CONTRACT.md    Events, formulas, and thresholds
-│   └── DECISION_LOG.md        Alternatives and tradeoffs
-└── data/sample_funnel.csv     Synthetic scenario inputs
-```
-
-## Integrity note
-
-This is a portfolio simulation, not a claim about a real employer or production result. Company identifiers and commercial thresholds are intentionally redacted; all displayed data is synthetic. The artifacts are written at the fidelity I would use with design, engineering, data, legal, and support partners.
+- index.html — interactive product + decision lab
+- app.js — local interactions and scenario model
+- styles.css — responsive, accessible presentation
+- docs/PRD_REDACTED.md — full product requirements document
+- docs/FRICTION_MAP.md — journey-level friction diagnosis
+- docs/EXPERIMENT_PLAN.md — pre-launch experiment design
+- docs/METRICS_CONTRACT.md — events, formulas, and thresholds
+- docs/DECISION_LOG.md — alternatives and tradeoffs
+- data/sample_funnel.csv — synthetic scenario inputs
 
 ## About the builder
 
-Built by [Pooja Hegde](https://github.com/Poojaahegde), an AI product manager and hands-on product builder. I turn ambiguous user problems into testable product decisions, then make the decision easy to inspect.
-
-
+Built by [Pooja Hegde](https://github.com/Poojaahegde), a product builder focused on AI and data products. I turn ambiguous problems into build-ready product contracts and measurable decisions.
