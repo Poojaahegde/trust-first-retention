@@ -1,7 +1,7 @@
 # PRD — Trust-First Cancellation
 
 **Status:** Ready for design and engineering review  
-**Owner:** Product  
+**Owner:** Pooja Hegde  
 **Partners:** Design, Web, Billing Platform, Data, Lifecycle, Support, Legal/Privacy  
 **Target release:** [REDACTED — planning window]  
 **Last updated:** 2026-08-25
